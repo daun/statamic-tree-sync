@@ -78,7 +78,7 @@ jobs:
         run: composer run test:ci
 
       - name: Upload code coverage
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         if: ${{ matrix.php == '8.5' && matrix.laravel == '13.*' }}
         with:
           files: ./coverage.xml
